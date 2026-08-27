@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students</title>
+
+    <style>
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>All Students</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>City</th>
+                <th>Email</th>
+                <th>obtained_marks</th>
+                <th>total_marks</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            {% for student in students %}
+            <tr>
+                <td>{{ student.name }}</td>
+                <td>{{ student.age }}</td>
+                <td>{{ student.city }}</td>
+                <td>{{ student.email }}</td>
+                <td>{{ student.obt_marks }}</td>
+                <td>{{ student.total_marks }}</td>
+            </tr>
+            {% endfor %}
+
+        </tbody>
+    </table>
+    {% comment %} <h3> Average Data{{average}}</h3> {% endcomment %}
+    {% comment %} <h3> Sum Data{{average}}</h3> {% endcomment %}
+    <h3> Minimum Number is {{average}}</h3>
+
+</body>
+</html>
